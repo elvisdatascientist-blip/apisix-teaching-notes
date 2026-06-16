@@ -1,4 +1,4 @@
-# APISIX v7 - Teaching Walkthrough Notes
+# APISIX
 
 ## 1. What is APISIX?
 
